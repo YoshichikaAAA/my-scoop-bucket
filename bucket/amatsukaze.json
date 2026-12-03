@@ -1,0 +1,27 @@
+{
+    "version": "1.1.1.9",
+    "description": "Amatsukaze (rigaya fork) - automated MPEG2-TS transcoder",
+    "homepage": "https://github.com/rigaya/Amatsukaze",
+    "license": "GPL-2.0-or-later",
+    "depends": "7zip",
+    "url": "https://github.com/rigaya/Amatsukaze/releases/download/1.1.1.9/Amatsukaze_1.1.1.9.7z",
+    "hash": "e21adcff98619e3a22ac73e4e5fb58acb85e7d120dadb5aa301568dddc1357c0",
+    "persist": [
+        "avs",
+        "bat",
+        "config",
+        "data",
+        "log",
+        "logo",
+        "profile"
+    ],
+    "shortcuts": [
+        ["Amatsukaze.bat", "Amatsukaze"],
+        ["AmatsukazeServer.bat", "Amatsukaze Server"],
+        ["AmatsukazeClient.bat", "Amatsukaze Client"]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/rigaya/Amatsukaze/releases/download/$version/Amatsukaze_$version.7z"
+    }
+}

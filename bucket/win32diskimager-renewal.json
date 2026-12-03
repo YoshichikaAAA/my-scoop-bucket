@@ -1,0 +1,40 @@
+{
+    "version": "2022.11.19",
+    "description": "Win32 Disk Imager Renewal - signed single-exe build (x86/x64/ARM64) of Win32 Disk Imager",
+    "homepage": "https://github.com/dnobori/DN-Win32DiskImagerRenewal",
+    "license": "GPL-2.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/dnobori/DN-Win32DiskImagerRenewal/releases/download/2022.11.19/Win32DiskImagerRenewal_x64.exe#/Win32DiskImager.exe",
+            "hash": "0d617399080e9efb22ac90bcc0f4c9b7f5b3d2f1e323b5c5c9982e84eb39ea97"
+        },
+        "32bit": {
+            "url": "https://github.com/dnobori/DN-Win32DiskImagerRenewal/releases/download/2022.11.19/Win32DiskImagerRenewal_x86.exe#/Win32DiskImager.exe",
+            "hash": "1ef2a86b7f03ad81e5a8c0ce86e8f6c98a196c7654859e664e6080b999a921e3"
+        },
+        "arm64": {
+            "url": "https://github.com/dnobori/DN-Win32DiskImagerRenewal/releases/download/2022.11.19/Win32DiskImagerRenewal_ARM64.exe#/Win32DiskImager.exe",
+            "hash": "f1253a4d6064f612b020814afd89231e207a4261d2dd0168b455d1fca05a8332"
+        }
+    },
+    "shortcuts": [
+        [
+            "Win32DiskImager.exe",
+            "Win32 Disk Imager Renewal"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/dnobori/DN-Win32DiskImagerRenewal/releases/download/$version/Win32DiskImagerRenewal_x64.exe#/Win32DiskImager.exe"
+            },
+            "32bit": {
+                "url": "https://github.com/dnobori/DN-Win32DiskImagerRenewal/releases/download/$version/Win32DiskImagerRenewal_x86.exe#/Win32DiskImager.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/dnobori/DN-Win32DiskImagerRenewal/releases/download/$version/Win32DiskImagerRenewal_ARM64.exe#/Win32DiskImager.exe"
+            }
+        }
+    }
+}

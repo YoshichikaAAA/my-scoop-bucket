@@ -1,0 +1,38 @@
+{
+    "version": "0.8.10",
+    "description": "ibisOffice - Rust/GPU office suite for DOCX, XLSX and PPTX",
+    "homepage": "https://github.com/ibisjp/ibis-office",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ibisjp/ibis-office/releases/download/v0.8.10/ibisOffice-0.8.10-Windows.zip",
+            "hash": "c6e248cfb82dd5942026a01e9abbcd82441d90b6d835d84de4f87329f63dab4b"
+        },
+        "arm64": {
+            "url": "https://github.com/ibisjp/ibis-office/releases/download/v0.8.10/ibisOffice-0.8.10-Windows-arm64.zip",
+            "hash": "f345bdd604a4701c65754f567f05e67bc18735af5e49a6c44b5fd35489284bcf"
+        }
+    },
+    "extract_dir": "ibisOffice",
+    "bin": "ibisOffice-mcp.exe",
+    "shortcuts": [
+        ["ibisOffice.exe", "ibisOffice"]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ibisjp/ibis-office/releases/download/v$version/ibisOffice-$version-Windows.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/ibisjp/ibis-office/releases/download/v$version/ibisOffice-$version-Windows-arm64.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                }
+            }
+        }
+    }
+}
