@@ -1,5 +1,4 @@
 {
-    "##": "This file is a template. Fill the blanks and add or remove fields as necessary.",
     "version": "6.00",
     "description": "CRC, MD5, SHA-1, SHA-2, SHA-3, 他多数(全62種)のハッシュ関数対応ハッシュ値算出ソフトウェアです。",
     "homepage": "https://www.vector.co.jp/soft/winnt/util/se489762.html",
@@ -16,5 +15,5 @@
             "HashSum.exe",
             "HashSum"
         ]
-    ],
+    ]
 }
