@@ -1,0 +1,33 @@
+{
+    "version": "0.12.3",
+    "description": "Arke",
+    "homepage": "https://github.com/Koimsurai/Arke",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Koimsurai/Arke/releases/download/v0.12.3/arke-0.12.3.exe#/Arke.exe",
+            "hash": "961a3376eb408df4acb08a6335c090e6407ec81d4bf93bbf3296d02ba75420cc"
+        },
+        "arm64": {
+            "url": "https://github.com/Koimsurai/Arke/releases/download/v0.12.3/arke-0.12.3-arm64.exe#/Arke.exe",
+            "hash": "3915d0c1bfcd42b635e88804531bb14373361ab39260f863fd99b1908e068389"
+        }
+    },
+    "shortcuts": [
+        [
+            "Arke.exe",
+            "Arke"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version.exe#/Arke.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version-arm64.exe#/Arke.exe"
+            }
+        }
+    }
+}
