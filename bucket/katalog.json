@@ -1,11 +1,14 @@
 {
-    "version": "3.0",
+    "version": "3.1",
     "description": "Katalog - Catalog your devices to search, analyze, and backup your files",
     "homepage": "https://sourceforge.net/projects/katalogg/",
-    "url": "https://downloads.sourceforge.net/project/katalogg/Katalog%203.0/Katalog_win64_portable_3.0.zip",
-    "hash": "9813071d568dc0415c256529a6e7936472b3abff8b5f9129f4fcfa023dbeb86e",
+    "url": "https://downloads.sourceforge.net/project/katalogg/Katalog%203.1/Katalog_win64_portable_3.1.zip",
+    "hash": "sha1:8e1b7fe01baf57e6c9633bafeec0b5596540f5e4",
     "shortcuts": [
-        ["Katalog.exe", "Katalog"]
+        [
+            "Katalog.exe",
+            "Katalog"
+        ]
     ],
     "checkver": {
         "url": "https://sourceforge.net/projects/katalogg/rss?path=/",
